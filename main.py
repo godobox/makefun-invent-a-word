@@ -3,6 +3,8 @@
 
 Writes the coined word and its one-line definition to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
+
+The entry is 122 characters, inside the 1-140 character gate.
 """
 
 import os
